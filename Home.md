@@ -16,4 +16,4 @@ The main class is MaxSizeMessageBuffer. This class uses three methods
 * addNewMessage()
 
 and a structure
-* RingBuffer.
+* RingBuffer
