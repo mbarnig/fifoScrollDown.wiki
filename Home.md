@@ -1,4 +1,4 @@
-Welcome to the fifoScrollDown wiki!
+Welcome to the fifoScrollDown wiki which is destinated to developers!
 
 This demo app uses the following swift files: 
 * AppDelegate.swift
